@@ -1,5 +1,9 @@
-I design workflows for collecting data, reviewing drafts and preparing reports. I use AI assistance for coding and debugging. I use Python and practise testing integrations when data is missing or arrives twice.
+# Renat Zaitov | AI Automation
 
-[Ukrainian writing toolkit](https://github.com/zaitovrenat-boop/ua-copywriter) · A bilingual guide and text checks for an AI-assisted editing workflow.
+I build workflows for teams that collect requests, review drafts and prepare reports.
 
-[LinkedIn](https://www.linkedin.com/in/zaitovrenat/)
+- **Telegram publishing** · Seven Make.com scenarios prepare drafts for my channel. I decide what gets published in a Telegram bot.
+- **Pult** · I compare job requirements across eight sources to choose what to learn next.
+- **Reels reporting** · An n8n prototype turns sample metrics into a weekly report and a suggested experiment.
+
+[Portfolio on LinkedIn](https://www.linkedin.com/in/zaitovrenat/details/featured/) · [Ukrainian writing toolkit](https://github.com/zaitovrenat-boop/ua-copywriter)
